@@ -34,6 +34,8 @@ Then go to your Spin Rhythm XD installation. [Make sure you installed BepInEx](h
 - `unhollowed/SSD.PlayerServiceManager.dll`
 - `unity-libs/UnityEngine.CoreModule.dll`
 
+### Note: Depending on the branch/version of the mod you are building, this requires more or less dependencies. You might want to copy extra files from `unity-libs` and/or `unhollowed`. Check [the csproj file](https://github.com/Raoul1808/SpeenChroma/blob/main/SpeenChroma.csproj) for more information.
+
 
 ## Compile the mod
 
